@@ -1,0 +1,44 @@
+{
+ "files": {
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/Player~333dc56ddffd8ea0/v4/0": {
+   "bytes": 2012,
+   "sha256": "d68733ca0ae97f17aeeec2b69e50837b20c7e4450ca84907349b24060d4479d6"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/Player~333dc56ddffd8ea0/v4/1": {
+   "bytes": 296,
+   "sha256": "a2d0010302bccb7fa8f9f498fd4fd14851004dd26607671e09595dd405db8152"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/Player~333dc56ddffd8ea0/v4/blobs": {
+   "bytes": 4,
+   "sha256": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/Player~333dc56ddffd8ea0/v4/manifest": {
+   "bytes": 58,
+   "sha256": "2f5cdc29ceeb2a1c87503eef5969a59f4440eaa919fae0d15daefc5e3145b0cc"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/SARC0000~f3a9b4e1a0576c96/v1/0": {
+   "bytes": 281392,
+   "sha256": "fd346d43e9a76a7fad18eadeaf722fc6a699732934a506eacb7957f1bd8659a9"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/SARC0000~f3a9b4e1a0576c96/v1/1": {
+   "bytes": 296,
+   "sha256": "e028cd1b60c3c8f32ae7a218ec3e44d4b5a5b1d0a92c3eadc222ed88df86ac52"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/SARC0000~f3a9b4e1a0576c96/v1/blobs": {
+   "bytes": 4,
+   "sha256": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece"
+  },
+  "7952987A/saves/0009000000000001/00000000-0000-0000-0000-00007952987a/SARC0000~f3a9b4e1a0576c96/v1/manifest": {
+   "bytes": 62,
+   "sha256": "05728aa92e5f19d8c70f6e00db235b7ef5c5e41cc6d4f67288723b68a495c783"
+  }
+ },
+ "hash_method": "SHA-256 of the UTF-8 text made of one line '<path>\\t<size>\\t<sha256>\\n' for every file under 7952987A, paths with forward slashes from the folder that holds 7952987A, the lines sorted by path",
+ "player": "Player~333dc56ddffd8ea0/v4",
+ "saved_utc": "2026-12-18T00:38:56Z",
+ "schema": "rbench-benchmark-save-1",
+ "slot": "SARC0000~f3a9b4e1a0576c96/v1",
+ "title": "Gone Fishing",
+ "tree_sha256": "071e72afd3f8ee1f858d0c5c1734832107163748246e3fe25d4f2a5b2a250ec3",
+ "version": 1
+}
